@@ -4,8 +4,9 @@ Docker provides the ability to package and run the application in an isolated en
 ## Docker-Engine
 Part of the Docker for working with container called Docker-Engine.
 
-It consist three main component:
+It consist of three main component:
 * Server running in the background
 * REST API that programs use for to interact with server.
 * CLI - command line interface (client)
 ![Docker-engine](https://docs.docker.com/engine/images/engine-components-flow.png)
+The CLI uses REST API to manage or interact with docker daemon using CLI commands or scripts. 
