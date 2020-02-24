@@ -8,3 +8,4 @@ It consist three main component:
 * Server running in the background
 * REST API that programs use for to interact with server.
 * CLI - command line interface (client)
+![Docker-engine](https://docs.docker.com/engine/images/engine-components-flow.png)
