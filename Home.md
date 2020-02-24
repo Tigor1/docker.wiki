@@ -9,4 +9,5 @@ It consist of three main component:
 * REST API that programs use for to interact with server.
 * CLI - command line interface (client)
 ![Docker-engine](https://docs.docker.com/engine/images/engine-components-flow.png)
+
 The CLI uses REST API to manage or interact with docker daemon using CLI commands or scripts. 
