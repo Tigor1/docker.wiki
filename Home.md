@@ -11,3 +11,8 @@ It consist of three main component:
 ![Docker-engine](https://docs.docker.com/engine/images/engine-components-flow.png)
 
 The CLI uses REST API to manage or interact with docker daemon using CLI commands or scripts. 
+
+# Basic docker terms
+**images** - read-only template with instructions for creating a Docker container.
+
+more about [docker](https://docs.docker.com/engine/docker-overview/)
